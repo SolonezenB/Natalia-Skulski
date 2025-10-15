@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #f6ede2;
+  scroll-behavior: smooth;
+  color: #3a2c1a;
+}
+
+.encabezado {
+  text-align: center;
+  background-color: #f5d5b1;
+  padding: 1rem;
+  font-family: "Brush Script MT", cursive;
+  font-size: 2rem;
+  color: #6e4a2b;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.seccion {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  transition: background 0.5s ease;
+}
+
+.beneficios {
+  background-color: #f9e7d0;
+}
+
+.cuidados {
+  background-color: #f1d2aa;
+}
+
+.contenido {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 85%;
+  gap: 3rem;
+}
+
+.texto {
+  flex: 1;
+}
+
+.texto h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.texto ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.marca {
+  margin-top: 2rem;
+  font-family: "Brush Script MT", cursive;
+  font-size: 2rem;
+  color: #6e4a2b;
+}
+
+.imagen img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.5s ease;
+}
+
+.imagen img:hover {
+  transform: scale(1.05);
+}
+
+/* Animación de aparición */
+.seccion {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.seccion.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Footer */
+.footer {
+  background-color: #f0cfa1;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 1rem;
+  color: #4a3421;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer a.instagram {
+  text-decoration: none;
+  color: white;
+  background-color: #f0b562;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.footer a.instagram:hover {
+  background-color: #f4ad49;
+}
+.footer a.facebook {
+  text-decoration: none;
+  color: white;
+  background-color: #f0b562;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+.footer a.facebook:hover {
+  background-color: #f4ad49;
+}
+
+/* Botón volver arriba */
+#btnArriba {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #6e4a2b;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  transition: opacity 0.4s ease, transform 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#btnArriba.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1.05);
+}
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contenido {
+    flex-direction: column;
+  }
+
+  .imagen img {
+    width: 90%;
+  }
+
+  .texto {
+    text-align: center;
+  }
+
+  .texto ul {
+    text-align: left;
+    font-size: 0.95rem;
+  }
+}
